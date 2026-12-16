@@ -9,6 +9,7 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Parameters;
 
 //Base class
+//updated by Tester2
 public class BaseTest {
 
 	protected WebDriver driver;
