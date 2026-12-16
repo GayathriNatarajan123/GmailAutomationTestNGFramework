@@ -1,0 +1,42 @@
+
+# Maven build output
+/target/
+
+# TestNG generated reports
+/test-output/
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# Eclipse generated files
+.classpath
+.project
+.settings/
+.metadata/
+.factorypath
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# VS Code files
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Windows generated files
+Thumbs.db
+Desktop.ini
+
+# Mac OS generated files
+.DS_Store
+
+# Local environment and credentials
+.env
+.env.local
